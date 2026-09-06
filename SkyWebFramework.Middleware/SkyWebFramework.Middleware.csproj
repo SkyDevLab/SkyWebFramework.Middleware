@@ -1,14 +1,48 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net9.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace>SkyWebFramework.Middleware</RootNamespace>
+    <LangVersion>latest</LangVersion>
+
+    <PackageId>SkyWebFramework.Middleware</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Surya Pratap Singh</Authors>
+    <Company>SkyWebFramework</Company>
+    <Product>SkyWebFramework Middleware Engine</Product>
+    <Description>High-performance ASP.NET Core middleware framework for .NET 8 and .NET 9 featuring strongly-typed configuration, path filtering, fluent pipeline builder, and production-ready middlewares: API Key Auth, Rate Limiting, Request Deduplication (idempotency), Security Headers, Request/Response Logging, Response Compression, Exception Mapping, and Correlation ID tracking.</Description>
+    <PackageTags>aspnetcore;middleware;deduplication;idempotency;rate-limiting;api-key-auth;security-headers;request-logging;correlation-id;skywebframework;dotnet;csharp;enterprise</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware.git</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>SkyWebFramework.png</PackageIcon>
+    <Copyright>Copyright (c) 2026 Surya Pratap Singh</Copyright>
+
+    <DebugType>embedded</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeSymbols>false</IncludeSymbols>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
   </PropertyGroup>
 
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
   </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="SkyWebFramework.png" Pack="true" PackagePath="\" Condition="Exists('SkyWebFramework.png')" />
+    <None Include="LICENSE.txt" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
 
 </Project>
