@@ -1,0 +1,17 @@
+## Build and output directories
+bin/
+obj/
+out/
+.vs/
+.idea/
+.vscode/
+
+## User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
