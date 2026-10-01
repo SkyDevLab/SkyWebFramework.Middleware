@@ -1,7 +1,7 @@
 # SkyWebFramework.Middleware
 
 [![NuGet Version](https://img.shields.io/nuget/v/SkyWebFramework.Middleware.svg)](https://www.nuget.org/packages/SkyWebFramework.Middleware)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-SkyWebFramework.Middleware-blue?logo=github)](https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-SkyWebFramework.Middleware-blue?logo=github)](https://github.com/SkyDevLab/SkyWebFramework.Middleware)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
 [![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0-purple.svg)](https://dotnet.microsoft.com/)
 
@@ -13,7 +13,7 @@ It provides a strongly-typed base configuration system (`EasyMiddleware<TConfig>
 
 ## 🔗 Repository & Links
 
-- **GitHub Repository**: [Skyrunner-Dev-ops/SkyWebFramework.Middleware](https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware)
+- **GitHub Repository**: [SkyDevLab/SkyWebFramework.Middleware](https://github.com/SkyDevLab/SkyWebFramework.Middleware)
 - **NuGet Package**: [SkyWebFramework.Middleware on NuGet.org](https://www.nuget.org/packages/SkyWebFramework.Middleware)
 
 ---
@@ -56,7 +56,7 @@ Install-Package SkyWebFramework.Middleware
 To clone and build the solution locally:
 
 ```bash
-git clone https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware.git
+git clone https://github.com/SkyDevLab/SkyWebFramework.Middleware.git
 cd SkyWebFramework.Middleware
 dotnet build -c Release
 ```
@@ -191,9 +191,9 @@ app.UseEasyPerformance(options =>
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit issues or pull requests on [GitHub](https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware).
+Contributions are welcome! Please feel free to submit issues or pull requests on [GitHub](https://github.com/SkyDevLab/SkyWebFramework.Middleware).
 
-1. Fork the Repository: `https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware`
+1. Fork the Repository: `https://github.com/SkyDevLab/SkyWebFramework.Middleware`
 2. Create your Feature Branch: `git checkout -b feature/AmazingFeature`
 3. Commit your Changes: `git commit -m 'Add some AmazingFeature'`
 4. Push to the Branch: `git push origin feature/AmazingFeature`
@@ -206,3 +206,10 @@ Contributions are welcome! Please feel free to submit issues or pull requests on
 This project is licensed under the [MIT License](LICENSE.txt).
 
 Copyright (c) 2026 Surya Pratap Singh - **SkyWebFramework**
+
+
+## 👤 Author & Project Identity
+
+**SkyWebFramework.Middleware** is created and maintained by **Surya Pratap Singh (SkyDevLab)**.
+
+GitHub: https://github.com/SkyDevLab
