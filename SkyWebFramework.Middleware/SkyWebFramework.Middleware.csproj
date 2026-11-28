@@ -8,7 +8,7 @@
     <LangVersion>latest</LangVersion>
 
     <PackageId>SkyWebFramework.Middleware</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Authors>Surya Pratap Singh</Authors>
     <Company>SkyWebFramework</Company>
     <Product>SkyWebFramework Middleware Engine</Product>
@@ -16,8 +16,8 @@
     <PackageTags>aspnetcore;middleware;deduplication;idempotency;rate-limiting;api-key-auth;security-headers;request-logging;correlation-id;skywebframework;dotnet;csharp;enterprise</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryType>git</RepositoryType>
-    <RepositoryUrl>https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware.git</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/Skyrunner-Dev-ops/SkyWebFramework.Middleware</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/SkyDevLab/SkyWebFramework.Middleware.git</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/SkyDevLab/SkyWebFramework.Middleware</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>SkyWebFramework.png</PackageIcon>
     <Copyright>Copyright (c) 2026 Surya Pratap Singh</Copyright>
